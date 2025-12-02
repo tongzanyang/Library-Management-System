@@ -1,0 +1,26 @@
+# config.yml
+app:
+  name: MyWebApp
+  version: "1.0.0"
+# flask数据库连接url
+QLALCHEMY_DATABASE_URI: mysql+mysqlconnector://root:t04241003+@localhost:3306/flask_test
+
+database:
+  host: localhost
+  port: 3306
+  db: book_mgr
+  username: root
+  password: "t04241003+"
+  charset: utf8
+
+features:
+  - auth
+  - logging
+  - metrics
+name:
+- tzy
+- lz
+- sbj
+- tcc
+- tzy
+- tyx
